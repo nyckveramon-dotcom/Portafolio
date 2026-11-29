@@ -20,7 +20,7 @@
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+  <nav class="navbar navbar-expand-lg navbar-top-custom" data-bs-theme="dark">
     <div class="container">
 
       <a class="navbar-brand fw-bold" href="#inicio">
@@ -54,63 +54,49 @@
 
     </div>
   </nav>
-<section id="inicio" class="hero-section position-relative w-100">
+  <section id="inicio" class="hero-section position-relative w-100">
 
+    <!-- Título FIJO encima del carrusel -->
     <div class="hero-fixed-title">
       <h1>HOLA! SOY<br>NYCOL</h1>
     </div>
 
     <div id="carouselHero" class="carousel slide carousel-fade" data-bs-ride="carousel">
 
-      <!-- Slides con texto dinámico -->
       <div class="carousel-inner">
         <div class="carousel-item active" data-bs-interval="3000">
           <img src="Img/atardecer.jpg" class="d-block w-100 hero-img" alt="Atardecer">
-          <div class="hero-badge-container">
-            <span class="hero-badge">Soñadora ✨</span>
-          </div>
+          <p class="hero-slide-word">Soñadora ✨</p>
         </div>
 
         <div class="carousel-item" data-bs-interval="3000">
           <img src="Img/colombiana.jpg" class="d-block w-100 hero-img" alt="Colombiana">
-          <div class="hero-badge-container">
-            <span class="hero-badge">Orgullosamente Colombiana 💛💙❤️</span>
-          </div>
+          <p class="hero-slide-word">Orgullosamente Colombiana </p>
         </div>
 
         <div class="carousel-item" data-bs-interval="3000">
           <img src="Img/familia.jpg" class="d-block w-100 hero-img" alt="Familia">
-          <div class="hero-badge-container">
-            <span class="hero-badge">Familiar 💜</span>
-          </div>
+          <p class="hero-slide-word">Familiar 💜</p>
         </div>
 
         <div class="carousel-item" data-bs-interval="3000">
           <img src="Img/gatos.jpg" class="d-block w-100 hero-img" alt="Gatos">
-          <div class="hero-badge-container">
-            <span class="hero-badge">Amante de los gatos 🐾</span>
-          </div>
+          <p class="hero-slide-word">Amante de los gatos 🐾</p>
         </div>
 
         <div class="carousel-item" data-bs-interval="3000">
           <img src="Img/naturaleza.jpg" class="d-block w-100 hero-img" alt="Naturaleza">
-          <div class="hero-badge-container">
-            <span class="hero-badge">Conectada con la naturaleza 🌿</span>
-          </div>
+          <p class="hero-slide-word">Conectada con la naturaleza 🌿</p>
         </div>
 
         <div class="carousel-item" data-bs-interval="3000">
           <img src="Img/libros v1.jpg" class="d-block w-100 hero-img" alt="Libros">
-          <div class="hero-badge-container">
-            <span class="hero-badge">Lectora curiosa 📚</span>
-          </div>
+          <p class="hero-slide-word">Lectora curiosa 📚</p>
         </div>
 
         <div class="carousel-item" data-bs-interval="3000">
           <img src="Img/pintura.jpg" class="d-block w-100 hero-img" alt="Pintura">
-          <div class="hero-badge-container">
-            <span class="hero-badge">Creativa & Auténtica 🎨</span>
-          </div>
+          <p class="hero-slide-word">Creativa & Auténtica 🎨</p>
         </div>
       </div>
 
@@ -135,6 +121,50 @@
 
     </div>
   </section>
+
+  <main class="container py-5">
+
+    <div class="row align-items-center mb-5 position-relative">
+
+      <div class="col-lg-7">
+
+        <!--SECCIÓN SOBRE MI-->
+        
+        <section id="sobremi" class="mb-5">
+          <h2 class="section-title mb-3">SOBRE MI</h2>
+          <div class="bio-card p-4">
+            <p class="fw-bold mb-2 text-purple">Desarrolladora Full-Stack 🌸</p>
+            <p class="mb-0 bio-text">
+              Conecto la estrategia y el código para crear experiencias web memorables. 
+              Cada idea se convierte en una aplicación robusta, intuitiva y atractiva. 
+            </p>
+          </div>
+        </section>
+
+        <!--SKILLS-->
+        <section id="skills">
+          <h2 class="section-title mb-3">SKILLS</h2>
+          <div class="d-flex flex-wrap gap-3">
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">JAVA</span>
+            <span class="skill-pill">PostgreSQL</span>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!--Ilustración lado derecho-->
+    <div class="col-lg-5 text-center mt-4 mt-lg-0">
+      <div class="character-wrapper">
+        <img src="Img/Nycol.jpg" alt="Ilustración Nycol" class="img-fluid character-img">
+      </div>
+    </div>
+
+    <!--SECCIÓN PROYECTOS-->
+    
+  </main>
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
