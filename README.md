@@ -4,7 +4,7 @@ Sitio web personal diseñado y desarrollado para presentar mis proyectos, habili
 
 ## 🚀 Demo en vivo (Deploy)
 
-> 🔗 **Enlace del deploy:** `https://nyckveramon-dotcom.github.io/Portafolio/`
+> 🔗 **Enlace del deploy:** https://nyckveramon-dotcom.github.io/Portafolio/
 
 ---
 
