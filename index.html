@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portafolio</title>
+  <title>Nycol Vera | Portafolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@600;700;800&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <!-- Bootstrap 5 -->
@@ -20,9 +20,8 @@
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-top-custom" data-bs-theme="dark">
+  <nav class="navbar navbar-expand-lg navbar-top-custom sticky-top" data-bs-theme="dark">
     <div class="container">
-
       <a class="navbar-brand fw-bold" href="#inicio">
         <span>Nycol Vera</span>
       </a>
@@ -51,18 +50,16 @@
           </li>
         </ul>
       </div>
-
     </div>
   </nav>
-  <section id="inicio" class="hero-section position-relative w-100">
 
-    <!-- Título FIJO encima del carrusel -->
+  <!-- HERO CARRUSEL -->
+  <section id="inicio" class="hero-section position-relative w-100">
     <div class="hero-fixed-title">
       <h1>HOLA! SOY<br>NYCOL</h1>
     </div>
 
     <div id="carouselHero" class="carousel slide carousel-fade" data-bs-ride="carousel">
-
       <div class="carousel-inner">
         <div class="carousel-item active" data-bs-interval="3000">
           <img src="Img/atardecer.jpg" class="d-block w-100 hero-img" alt="Atardecer">
@@ -71,7 +68,7 @@
 
         <div class="carousel-item" data-bs-interval="3000">
           <img src="Img/colombiana.jpg" class="d-block w-100 hero-img" alt="Colombiana">
-          <p class="hero-slide-word">Orgullosamente Colombiana </p>
+          <p class="hero-slide-word">Orgullosamente Colombiana</p>
         </div>
 
         <div class="carousel-item" data-bs-interval="3000">
@@ -118,30 +115,29 @@
         <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="5" aria-label="Slide 6"></button>
         <button type="button" data-bs-target="#carouselHero" data-bs-slide-to="6" aria-label="Slide 7"></button>
       </div>
-
     </div>
   </section>
 
   <main class="container py-5">
 
+    <!-- FILA PRINCIPAL: SOBRE MÍ + SKILLS (IZQUIERDA) E ILUSTRACIÓN (DERECHA) -->
     <div class="row align-items-center mb-5 position-relative">
 
+      <!-- Columna izquierda -->
       <div class="col-lg-7">
-
-        <!--SECCIÓN SOBRE MI-->
-        
+        <!-- SECCIÓN SOBRE MI -->
         <section id="sobremi" class="mb-5">
           <h2 class="section-title mb-3">SOBRE MI</h2>
           <div class="bio-card p-4">
             <p class="fw-bold mb-2 text-purple">Desarrolladora Full-Stack 🌸</p>
             <p class="mb-0 bio-text">
-              Conecto la estrategia y el código para crear experiencias web memorables. 
-              Cada idea se convierte en una aplicación robusta, intuitiva y atractiva. 
+              Conecto la estrategia y el código para crear experiencias web memorables.
+              Cada idea se convierte en una aplicación robusta, intuitiva y atractiva.
             </p>
           </div>
         </section>
 
-        <!--SKILLS-->
+        <!-- SKILLS -->
         <section id="skills">
           <h2 class="section-title mb-3">SKILLS</h2>
           <div class="d-flex flex-wrap gap-3">
@@ -153,18 +149,309 @@
           </div>
         </section>
       </div>
+
+      <!-- Columna derecha: Ilustración dentro del mismo row -->
+      <div class="col-lg-5 text-center mt-4 mt-lg-0">
+        <div class="character-wrapper">
+          <img src="Img/Nycol.jpg" alt="Ilustración Nycol" class="img-fluid character-img">
+        </div>
+      </div>
+
     </div>
 
-    <!--Ilustración lado derecho-->
-    <div class="col-lg-5 text-center mt-4 mt-lg-0">
-      <div class="character-wrapper">
-        <img src="Img/Nycol.jpg" alt="Ilustración Nycol" class="img-fluid character-img">
+    <!-- SECCIÓN PROYECTOS -->
+    <section id="proyectos" class="mt-3 mb-5 pt-0">
+      <h2 class="section-title mb-4">PROYECTOS</h2>
+      <div class="row g-4">
+
+        <!-- Proyecto 1 -->
+        <div class="col-md-4">
+          <div class="project-card-v2 h-100 d-flex flex-column" data-bs-toggle="modal" data-bs-target="#modalProyecto1">
+            <div class="project-img-wrapper">
+              <img src="Img/Proyecto1.jpg" alt="Blank Space E-commerce" class="project-thumb">
+              <div class="project-overlay">
+                <span class="overlay-pill"><i class="bi bi-eye me-1"></i> Ver detalles</span>
+              </div>
+            </div>
+            <div class="p-4 d-flex justify-content-between align-items-center flex-grow-1">
+              <div>
+                <h3 class="project-title mb-1">Blank Space</h3>
+                <p class="small text-muted mb-0">E-commerce de ropa personalizada</p>
+              </div>
+              <span class="project-btn">
+                <i class="bi bi-arrow-up-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="col-md-4">
+          <div class="project-card-v2 h-100 d-flex flex-column" data-bs-toggle="modal" data-bs-target="#modalProyecto2">
+            <div class="project-img-wrapper">
+              <img src="Img/Proyecto2.png" alt="Planificador de tareas" class="project-thumb">
+              <div class="project-overlay">
+                <span class="overlay-pill"><i class="bi bi-eye me-1"></i> Ver detalles</span>
+              </div>
+            </div>
+            <div class="p-4 d-flex justify-content-between align-items-center flex-grow-1">
+              <div>
+                <h3 class="project-title mb-1">Planificador de tareas</h3>
+                <p class="small text-muted mb-0">Organizador interactivo de tareas</p>
+              </div>
+              <span class="project-btn">
+                <i class="bi bi-arrow-up-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="col-md-4">
+          <div class="project-card-v2 h-100 d-flex flex-column" data-bs-toggle="modal" data-bs-target="#modalProyecto3">
+            <div class="project-img-wrapper">
+              <img src="Img/Proyecto3.jpg" alt="Dulce Capricho Landing Page" class="project-thumb">
+              <div class="project-overlay">
+                <span class="overlay-pill"><i class="bi bi-eye me-1"></i> Ver detalles</span>
+              </div>
+            </div>
+            <div class="p-4 d-flex justify-content-between align-items-center flex-grow-1">
+              <div>
+                <h3 class="project-title mb-1">Página Dulce Capricho</h3>
+                <p class="small text-muted mb-0">Landing interactivo con carrito persistente</p>
+              </div>
+              <span class="project-btn">
+                <i class="bi bi-arrow-up-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MODALES DE LOS PROYECTOS -->
+
+    <!-- Modal 1 -->
+    <div class="modal fade" id="modalProyecto1" tabindex="-1" aria-labelledby="modalProyecto1Label" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content modal-custom">
+          <div class="modal-header border-0 pb-0">
+            <h5 class="modal-title fw-bold" id="modalProyecto1Label">Blank Space — Plataforma E-commerce</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="Img/Proyecto1.jpg" alt="Vista previa Blank Space" class="img-fluid rounded-4 mb-3 w-100 modal-project-img">
+            <p class="mb-3">
+              Plataforma web full-stack de comercio electrónico donde los clientes diseñan sus propias prendas de vestir de forma interactiva, con carrito persistente y gestión de catálogo.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="badge-tech">HTML5</span>
+              <span class="badge-tech">CSS3</span>
+              <span class="badge-tech">JavaScript</span>
+              <span class="badge-tech">JAVA y SpringBoot</span>
+              <span class="badge-tech">PostgreSQL</span>
+            </div>
+          </div>
+          <div class="modal-footer border-0 pt-0">
+            <a href="https://github.com/nyckveramon-dotcom/ProyectoFinal-Frontend.git" target="_blank" rel="noopener" class="btn-modal-outline">
+              <i class="bi bi-github me-2"></i> Ver Código
+            </a>
+            <a href="https://jhonatanreyes276.github.io/ProyectoFinal-Frontend/" target="_blank" rel="noopener" class="btn-modal-solid">
+              <i class="bi bi-box-arrow-up-right me-2"></i> Ver Deploy
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
-    <!--SECCIÓN PROYECTOS-->
-    
+    <!-- Modal 2 -->
+    <div class="modal fade" id="modalProyecto2" tabindex="-1" aria-labelledby="modalProyecto2Label" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content modal-custom">
+          <div class="modal-header border-0 pb-0">
+            <h5 class="modal-title fw-bold" id="modalProyecto2Label">Planificador de Tareas</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="Img/Proyecto2.png" alt="Vista previa Planificador de Tareas" class="img-fluid rounded-4 mb-3 w-100 modal-project-img">
+            <p class="mb-3">
+              Aplicación web para organizar actividades diarias mediante tarjetas dinámicas, conexión con APIs de temperatura, música y frases.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="badge-tech">HTML5</span>
+              <span class="badge-tech">CSS3</span>
+              <span class="badge-tech">JavaScript</span>
+              <span class="badge-tech">JAVA y SpringBoot</span>
+            </div>
+          </div>
+          <div class="modal-footer border-0 pt-0">
+            <a href="https://github.com/nyckveramon-dotcom/Planificador-de-Tareas.git" target="_blank" rel="noopener" class="btn-modal-outline">
+              <i class="bi bi-github me-2"></i> Ver Código
+            </a>
+            <a href="https://nyckveramon-dotcom.github.io/Planificador-de-Tareas/" target="_blank" rel="noopener" class="btn-modal-solid">
+              <i class="bi bi-box-arrow-up-right me-2"></i> Ver Deploy
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="modalProyecto3" tabindex="-1" aria-labelledby="modalProyecto3Label" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content modal-custom">
+          <div class="modal-header border-0 pb-0">
+            <h5 class="modal-title fw-bold" id="modalProyecto3Label">Dulce Capricho — Landing Page & Carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img src="Img/Proyecto3.jpg" alt="Vista previa Dulce Capricho" class="img-fluid rounded-4 mb-3 w-100 modal-project-img">
+            <p class="mb-3">
+              Landing page enfocada en frontend para exhibir productos con carrusel visual, manejo de carrito de compras interactivo y persistencia de datos en el navegador.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="badge-tech">HTML5</span>
+              <span class="badge-tech">CSS3</span>
+              <span class="badge-tech">JavaScript</span>
+            </div>
+          </div>
+          <div class="modal-footer border-0 pt-0">
+            <a href="https://github.com/nyckveramon-dotcom/Hackaton-Lading-Page.git" target="_blank" rel="noopener" class="btn-modal-outline">
+              <i class="bi bi-github me-2"></i> Ver Código
+            </a>
+            <a href="https://nyckveramon-dotcom.github.io/Hackaton-Lading-Page/" target="_blank" rel="noopener" class="btn-modal-solid">
+              <i class="bi bi-box-arrow-up-right me-2"></i> Ver Deploy
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="my-5 pt-2">
+      <div class="contact-card p-4 p-md-5">
+        <div class="row align-items-center g-4">
+
+          <!-- Lado izquierdo -->
+          <div class="col-lg-7">
+            <h2 class="section-title mb-2">CONTACTO</h2>
+            <p class="mb-4 contact-subtitle">
+              ¿Tienes una oportunidad en mente? ✨<br>
+              ¡Hablemos! Me encantaría conversar contigo.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <button type="button" class="btn-contact-pill border-0" data-bs-toggle="modal" data-bs-target="#modalContacto">
+                <i class="bi bi-envelope me-2"></i> Envíame un mensaje
+              </button>
+              <a href="Docs/CV_Nycol_Vera.pdf" target="_blank" rel="noopener" download class="btn-cv-pill">
+                <i class="bi bi-file-earmark-person me-2"></i> Descargar CV
+              </a>
+            </div>
+          </div>
+
+          <!-- Lado derecho -->
+          <div class="col-lg-5">
+            <ul class="list-unstyled contact-links mb-0 d-flex flex-column gap-3">
+              <li>
+                <a href="mailto:nycolvera14@gmail.com?subject=Oportunidad%20Laboral%20-%20Portafolio">
+                  <span class="contact-icon-box"><i class="bi bi-envelope"></i></span>
+                  <span>nycolvera14@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/nycol-vanesa-vera-montaño-desarrollador-web" target="_blank" rel="noopener">
+                  <span class="contact-icon-box"><i class="bi bi-linkedin"></i></span>
+                  <span>/in/nycolvera</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/nyckveramon-dotcom" target="_blank" rel="noopener">
+                  <span class="contact-icon-box"><i class="bi bi-github"></i></span>
+                  <span>github.com/nyckveramon-dotcom</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL DE CONTACTO DIRECTO -->
+    <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content modal-custom">
+          <div class="modal-header border-0 pb-0">
+            <h5 class="modal-title fw-bold" id="modalContactoLabel">Hablemos ✨</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p class="small mb-3">Déjame tu mensaje y te responderé lo antes posible.</p>
+            <form action="https://formspree.io/f/xvkrgjgg" method="POST">
+              <div class="mb-3">
+                <label for="contactName" class="form-label small fw-semibold">Tu nombre o empresa</label>
+                <input type="text" class="form-control input-pastel" id="contactName" name="name" placeholder="Ej. Laura Gómez - Tech Recruiter" required>
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label small fw-semibold">Tu correo electrónico</label>
+                <input type="email" class="form-control input-pastel" id="contactEmail" name="email" placeholder="nombre@empresa.com" required>
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label small fw-semibold">Mensaje</label>
+                <textarea class="form-control input-pastel" id="contactMessage" name="message" rows="3" placeholder="Escribe tu mensaje aquí." required></textarea>
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-2">
+                <a href="mailto:nycolvera14@gmail.com?subject=Contacto%20desde%20Portafolio" class="small text-decoration-underline text-purple">
+                  O abrir mi app de correo
+                </a>
+                <button type="submit" class="btn-contact-pill border-0">
+                  <i class="bi bi-send me-2"></i> Enviar mensaje
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-custom py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center gy-3 text-center text-md-start">
+
+        <!-- Marca -->
+        <div class="col-md-4">
+          <div class="footer-monogram">NV</div>
+          <div class="fw-bold small">NYCOL VERA</div>
+          <div class="text-muted small fst-italic">Aprender, crear, transformar</div>
+        </div>
+
+        <!-- Íconos sociales centro -->
+        <div class="col-md-4 text-center">
+          <div class="d-inline-flex gap-3 footer-social">
+            <a href="mailto:nycolvera14@gmail.com" aria-label="Correo" class="footer-icon-circle"><i class="bi bi-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/nycol-vanesa-vera-monta%C3%B1o-desarrollador-web/" target="_blank" rel="noopener" aria-label="LinkedIn" class="footer-icon-circle"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/nyckveramon-dotcom" target="_blank" rel="noopener" aria-label="GitHub" class="footer-icon-circle"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Enlaces y botón volver arriba -->
+        <div class="col-md-4 text-md-end">
+          <div class="footer-nav mb-2 d-flex flex-wrap justify-content-center justify-content-md-end gap-3 small">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobremi">Sobre mí</a>
+            <a href="#skills">Skills</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>

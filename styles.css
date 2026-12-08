@@ -4,6 +4,10 @@
   --text-dark: #3B2334;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--bg-pink);
   font-family: 'Quicksand', sans-serif;
@@ -12,6 +16,7 @@ body {
   overflow-x: hidden;
 }
 
+/* ================= NAVBAR ================= */
 .navbar.navbar-top-custom {
   --bs-navbar-bg: #613B58;
   --bs-navbar-color: #ffffff;
@@ -33,28 +38,26 @@ body {
   opacity: 0.85;
 }
 
-/* Hero a ancho completo */
+/* ================= HERO CARRUSEL ================= */
 .hero-img {
   height: 450px;
   object-fit: cover;
   object-position: center;
 }
 
-/* Degradado suave sobre la foto para que el texto oscuro se lea bien */
 .carousel-item::after {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(248, 215, 224, 0.85) 0%,
-    rgba(248, 215, 224, 0.35) 45%,
-    rgba(248, 215, 224, 0.1) 100%
+    rgba(248, 206, 214, 0.88) 0%,
+    rgba(248, 206, 214, 0.35) 45%,
+    rgba(248, 206, 214, 0.1) 100%
   );
   pointer-events: none;
 }
 
-/* Título fijo HOLA! SOY NYCOL */
 .hero-fixed-title {
   position: absolute;
   top: 18%;
@@ -104,4 +107,365 @@ body {
   height: 10px;
   border-radius: 50%;
   margin: 0 5px;
+}
+
+/* ================= TÍTULOS Y BIO ================= */
+.section-title {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: var(--text-dark);
+  letter-spacing: 0.5px;
+}
+
+.text-purple {
+  color: var(--purple-dark);
+}
+
+.bio-card {
+  background-color: rgba(255, 255, 255, 0.88);
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(97, 59, 88, 0.08);
+  max-width: 540px;
+}
+
+.bio-text {
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+/* ================= SKILLS ================= */
+.skill-pill {
+  background-color: var(--purple-dark);
+  color: #ffffff;
+  padding: 10px 26px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 10px rgba(97, 59, 88, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.skill-pill:hover {
+  transform: translateY(-2px);
+}
+
+/* ================= ILUSTRACIÓN DERECHA ================= */
+.character-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.character-img {
+  width: 100%;
+  max-width: 460px;
+  max-height: 430px;
+  object-fit: contain;
+  transform: scale(1.04);
+  -webkit-mask-image: radial-gradient(ellipse 82% 85% at 55% 48%, black 66%, transparent 99%);
+  mask-image: radial-gradient(ellipse 82% 85% at 55% 48%, black 66%, transparent 99%);
+}
+
+/* ================= PROYECTOS (CARDS EN PURPLE-DARK) ================= */
+.project-card-v2 {
+  background-color: var(--purple-dark);
+  color: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(97, 59, 88, 0.18);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card-v2:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(97, 59, 88, 0.28);
+}
+
+.project-img-wrapper {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+  background-color: #f3c6d3;
+}
+
+.project-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.project-card-v2:hover .project-thumb {
+  transform: scale(1.06);
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(59, 35, 52, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-card-v2:hover .project-overlay {
+  opacity: 1;
+}
+
+.overlay-pill {
+  background-color: var(--bg-pink);
+  color: var(--text-dark);
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+
+.project-card-v2 .text-muted {
+  color: #F4DCE3 !important;
+}
+
+.project-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--bg-pink);
+  color: var(--text-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.project-card-v2:hover .project-btn {
+  transform: scale(1.1);
+}
+
+/* ================= MODALES ================= */
+.modal-custom {
+  background-color: #FFF7F9;
+  border-radius: 24px;
+  border: none;
+  color: var(--text-dark);
+  padding: 0.5rem;
+}
+
+.modal-project-img {
+  max-height: 320px;
+  object-fit: cover;
+  border: 1px solid rgba(97, 59, 88, 0.12);
+}
+
+.badge-tech {
+  background-color: var(--bg-pink);
+  color: var(--purple-dark);
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.btn-modal-solid {
+  background-color: var(--purple-dark);
+  color: #ffffff;
+  padding: 9px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn-modal-solid:hover {
+  color: #ffffff;
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.btn-modal-outline {
+  border: 2px solid var(--purple-dark);
+  color: var(--purple-dark);
+  padding: 7px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-modal-outline:hover {
+  background-color: var(--purple-dark);
+  color: #ffffff;
+}
+
+/* ================= CONTACTO & CV ================= */
+.contact-card {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 26px;
+  box-shadow: 0 8px 24px rgba(97, 59, 88, 0.08);
+}
+
+.contact-subtitle {
+  color: var(--text-dark);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.btn-contact-pill {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--purple-dark);
+  color: #ffffff;
+  padding: 11px 26px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn-contact-pill:hover {
+  color: #ffffff;
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.btn-cv-pill {
+  display: inline-flex;
+  align-items: center;
+  background-color: transparent;
+  border: 2px solid var(--purple-dark);
+  color: var(--purple-dark);
+  padding: 9px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-cv-pill:hover {
+  background-color: var(--purple-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.contact-links a span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-links a:hover {
+  color: var(--purple-dark);
+}
+
+.contact-icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: var(--bg-pink);
+  color: var(--purple-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.input-pastel {
+  border-radius: 14px;
+  border: 1.5px solid rgba(97, 59, 88, 0.25);
+  background-color: #ffffff;
+  color: var(--text-dark);
+}
+
+.input-pastel:focus {
+  border-color: var(--purple-dark);
+  box-shadow: 0 0 0 0.2rem rgba(97, 59, 88, 0.15);
+}
+
+/* ================= FOOTER ================= */
+.footer-custom {
+  background-color: #FFF7F9;
+  border-top: 1px solid rgba(97, 59, 88, 0.1);
+}
+
+.footer-monogram {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--purple-dark);
+  line-height: 1;
+}
+
+.footer-icon-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--bg-pink);
+  color: var(--purple-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.footer-icon-circle:hover {
+  background-color: var(--purple-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.footer-nav a {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-nav a:hover {
+  color: var(--purple-dark);
+}
+
+.btn-top-pill {
+  display: inline-block;
+  background-color: var(--purple-dark);
+  color: #ffffff;
+  padding: 6px 20px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.btn-top-pill:hover {
+  color: #ffffff;
+  opacity: 0.9;
 }
